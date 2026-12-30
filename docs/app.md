@@ -1,12 +1,12 @@
 # 木牛独立 App · macOS
 
-仅供 Apple Silicon Mac 试用，系统要求 macOS 14 或更新版本。公开预览 1 使用木牛 0.2.0 构建 4，随包包含 DSH 0.4.1-alpha.1、Lind、Node.js 和 Python 运行资源。
+适用于 Apple Silicon Mac，系统要求 macOS 14 或更新版本。公开预览 2 使用木牛 0.2.0 构建 5，随包包含 DSH 0.4.1-alpha.1、Lind、Node.js 和 Python 运行资源。
 
 **下载前请注意**　此预览包为本机构建，使用临时签名，尚未经过 Apple Developer ID 签名与公证。macOS 或机构设备管理策略可能拦截启动。请遵守本机安全策略，不要关闭系统防护。受限设备可改用 [Skills](skills.md)，或等待经公证的版本。参阅 [Apple 的 macOS 分发说明](https://developer.apple.com/macos/distribution/)。
 
 ## 第一次打开
 
-1. 在[本版发布页](https://github.com/TeamZaobi/muniu/releases/tag/v0.2.0-preview.1)选择 .dmg 安装镜像，按需使用 SHA256SUMS 核对文件。退出正在运行的木牛，保留旧应用并先导出重要项目副本。
+1. 在[本版发布页](https://github.com/TeamZaobi/muniu/releases/tag/v0.2.0-preview.2)选择 .dmg 安装镜像，按需使用 SHA256SUMS 核对文件。退出正在运行的木牛，保留旧应用并先导出重要项目副本。
 2. 打开镜像，将「木牛」拖到「应用程序」。打开木牛，若显示预览说明，请先阅读。
 3. 空白档案会显示双人阅片仿真练习。先看「6 月补入 4 例」和「6 月 4 日」的区别。点「核对依据」后预览修订。采用一处修改后，整份报告仍要由你确认。
 4. 试试用鼠标指向节点滚动，拖动空白位置平移。按 0 返回全图，按 Esc 返回上一层。打开「随手记」可以单独记录一个问题，稍后补充材料。
@@ -16,4 +16,8 @@
 
 本机档案位于用户目录的 `Library/Application Support/MuniuResearch`，同系列应用共用。请勿同时运行两份。导出 Markdown 供阅读，另存完整 JSON 工作副本供重新接续。导出的文件为明文，可能包含导入材料和研究对话，请妥善保管。卸载应用前请保留需要的数据。不要在公开反馈里上传真实工作副本。
 
-试用包仅用于方法练习与流程评估。实际提供商、联网行为与费用由所选模型、宿主配置及插件决定。只使用纯仿真或获授权的去标识材料。安装包内的第三方组件参见[许可与来源](third-party.md)。
+这个预览版本用于科研方法练习与流程评估。实际提供商、联网行为与费用由所选模型、宿主配置及插件决定。只使用纯仿真或获授权的去标识材料。安装包内的第三方组件参见[许可与来源](third-party.md)。
+
+## 许可
+
+Copyright (c) 2026 Team Zaobi。公开预览 2 中有权授权的自有部分采用 [MITNC-1.0（No Claude）](https://github.com/TeamZaobi/muniu/blob/v0.2.0-preview.2/LICENSE)，第三方组件保留原许可。分发副本或实质性部分时，请随附完整许可并遵守第 2 节的排除及传递条款。
