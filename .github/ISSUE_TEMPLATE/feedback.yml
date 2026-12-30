@@ -1,0 +1,34 @@
+name: 试用反馈
+description: 用仿真材料描述遇到的问题或建议
+title: "[试用] "
+body:
+  - type: markdown
+    attributes:
+      value: "这里的内容会公开。请勿提交真实病历、私人联系方式、密钥、完整日志或工作副本。"
+  - type: dropdown
+    id: edition
+    attributes:
+      label: 使用方式
+      options:
+        - 独立 App
+        - DSH 插件
+        - Lind Skills
+        - 安装和说明
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: 软件版本与操作系统
+      placeholder: "例如 木牛 0.2.0 公开预览 1，macOS 15"
+  - type: textarea
+    id: task
+    attributes:
+      label: 你想完成什么？在哪一步遇到困难？
+      description: 请尽量用仓库里的仿真材料描述场景、操作和实际结果。
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 你希望怎样改进？
